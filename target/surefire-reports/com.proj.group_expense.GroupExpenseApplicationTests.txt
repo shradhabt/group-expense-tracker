@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.proj.group_expense.GroupExpenseApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.854 s -- in com.proj.group_expense.GroupExpenseApplicationTests
