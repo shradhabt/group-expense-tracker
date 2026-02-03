@@ -51,28 +51,43 @@ The application will start at:
 
 📌 API Endpoints
 🧳 Trip APIs
+
 Method	Endpoint	Description
+
 POST	/api/trip/add-trip	Create a trip
+
 GET	/api/trip/	Get all trips
+
 GET	/api/trip/{tripId}	Get trip by ID
+
 DELETE	/api/trip/{tripId}	Delete trip
+
 POST	/api/trip/{tripId}/add-person	Add person to trip
+
 DELETE	/api/trip/{tripId}/delete-person	Remove person
+
 GET	/api/trip/search?query=	Search trips
+
 💰 Expense APIs
+
 Method	Endpoint	Description
+
 POST	/api/expense/add-expense	Add or update expense
+
 GET	/api/expense/{tripId}/all-expenses	Get all expenses
+
 DELETE	/api/expense/{expenseId}	Delete expense
+
 GET	/api/expense/{tripId}/balances	Get balances
+
 GET	/api/expense/trip/{tripId}/expenses	Filter expenses by date
+
 🔁 Settlement APIs
+
 Method	Endpoint	Description
+
 POST	/api/settlement/{tripId}/settle-up	Settle balances
-📤 Export APIs
-Method	Endpoint	Description
-GET	/api/export/{tripId}	Export expenses to Excel
-🧮 Settlement Logic (How it Works)
+
 
 Calculates net balance per person
 Creditors (positive balance) and debtors (negative balance)
